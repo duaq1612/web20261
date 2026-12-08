@@ -243,8 +243,7 @@
 
     // Khi triển khai online, thay URL bên dưới bằng URL Backend của bạn trên Render
     // Ví dụ: "https://rbac-backend-xxxx.onrender.com/api/v1"
-    const API_BASE = window.localStorage.getItem("rbac_api_base") || "http://localhost:3001/api/v1";
-
+    const API_BASE = window.localStorage.getItem("rbac_api_base") || "https://web20261.onrender.com/api/v1";
     const TOKEN_KEY = "rbac_token";
     const getToken = () => sessionStorage.getItem(TOKEN_KEY);
     const setToken = (t) =>
